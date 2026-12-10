@@ -8901,7 +8901,7 @@ function iglYtMontar(player, track, opts){
     frame.title=track.titulo+(track.autor?' · '+track.autor:'')+' (YouTube)';
     const orig=/^https?:$/.test(location.protocol)?'&origin='+encodeURIComponent(location.origin):'';
     frame.src='https://www.youtube-nocookie.com/embed/'+encodeURIComponent(track.id)+'?enablejsapi=1&controls=1&rel=0&playsinline=1'+orig;
-    frame.allow='encrypted-media; picture-in-picture; fullscreen';
+    frame.allow='autoplay; encrypted-media; picture-in-picture; fullscreen';
     frame.allowFullscreen=true;
     frame.referrerPolicy='strict-origin-when-cross-origin';
     frame.addEventListener('load',()=>{ if(iglYtAtual!==y) return; btToca.disabled=false; est.textContent='Pronto: toque em ▶ Tocar';
